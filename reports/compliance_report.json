@@ -1,0 +1,13 @@
+{
+    "generated_at": "2026-06-25T14:44:52.823981",
+    "results": {
+        "namespaces_scanned": 4,
+        "pods_scanned": 8,
+        "resource_limit_findings": 10,
+        "privileged_container_findings": 1,
+        "missing_label_findings": 16,
+        "total_findings": 27,
+        "compliance_score": -12.5,
+        "compliance_rating": "Critical"
+    }
+}
